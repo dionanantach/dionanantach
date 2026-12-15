@@ -13,7 +13,9 @@ Portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengel
 
 Linkcah membantu mengatur tautan kerja dengan kategori, pencarian, dan favorit. Mendukung sinkronisasi Google Sheets serta pemasangan sebagai PWA.
 
-[Demo aplikasi](https://dionanantach.github.io/linkcah/?demo) &nbsp;·&nbsp; [Lihat tampilan](./assets/linkcah-demo.png) &nbsp;·&nbsp; [Repositori dan dokumentasi](https://github.com/dionanantach/linkcah)
+<a href="./assets/linkcah-demo.png" title="Lihat tampilan Linkcah ukuran penuh"><img src="./assets/linkcah-demo.png" width="240" alt="Preview tampilan demo Linkcah"></a>
+
+[Demo aplikasi](https://dionanantach.github.io/linkcah/?demo) &nbsp;·&nbsp; [Repositori dan dokumentasi](https://github.com/dionanantach/linkcah)
 
 ---
 
@@ -33,7 +35,9 @@ Workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda, dengan inte
 
 Analisis transaksi kafe yang mencakup pembersihan data, jam sibuk, metode pembayaran, dan transaksi per kasir.
 
-[Ringkasan analisis](https://github.com/dionanantach/Data-Analytics-Portfolio/tree/main/analisis-penjualan-kafe) &nbsp;·&nbsp; [Lihat grafik](./assets/kafe-transaksi-per-jam.png) &nbsp;·&nbsp; [Notebook](https://github.com/dionanantach/Data-Analytics-Portfolio/blob/main/analisis-penjualan-kafe/analisis_transaksi_kafe.ipynb)
+<a href="./assets/kafe-transaksi-per-jam.png" title="Lihat grafik ukuran penuh"><img src="./assets/kafe-transaksi-per-jam.png" width="240" alt="Preview grafik transaksi kafe per jam"></a>
+
+[Ringkasan analisis](https://github.com/dionanantach/Data-Analytics-Portfolio/tree/main/analisis-penjualan-kafe) &nbsp;·&nbsp; [Notebook](https://github.com/dionanantach/Data-Analytics-Portfolio/blob/main/analisis-penjualan-kafe/analisis_transaksi_kafe.ipynb)
 
 ## Teknologi
 
