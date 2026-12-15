@@ -4,14 +4,15 @@ Portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengel
 
 ## Proyek
 
-| [Linkcah](#linkcah) | [Analisis Penjualan Kafe](#analisis-penjualan-kafe) |
-| :---: | :---: |
-| <a href="./assets/linkcah-demo.png" title="Lihat tampilan Linkcah ukuran penuh"><img src="./assets/linkcah-demo.png" width="220" alt="Preview tampilan demo Linkcah"></a> | <a href="./assets/kafe-transaksi-per-jam.png" title="Lihat grafik ukuran penuh"><img src="./assets/kafe-transaksi-per-jam.png" width="220" alt="Preview grafik transaksi kafe per jam"></a> |
 
 ### Linkcah
 <sub>PWA &nbsp; / &nbsp; JavaScript &nbsp; / &nbsp; Google Sheets &amp; Apps Script</sub>
 
 Linkcah membantu mengatur tautan kerja dengan kategori, pencarian, dan favorit. Mendukung sinkronisasi Google Sheets serta pemasangan sebagai PWA.
+
+| Tampilan laptop | Tampilan ponsel |
+| :---: | :---: |
+| <a href="./assets/linkcah-demo.png"><img src="./assets/linkcah-demo.png" width="200" alt="Linkcah pada laptop"></a> | <a href="./assets/linkcah-mobile.png"><img src="./assets/linkcah-mobile.png" width="65" alt="Linkcah pada ponsel"></a> |
 
 [Demo aplikasi](https://dionanantach.github.io/linkcah/?demo) &nbsp;·&nbsp; [Repositori dan dokumentasi](https://github.com/dionanantach/linkcah)
 
@@ -24,6 +25,10 @@ Workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda, dengan inte
 
 **Status:** dalam pengembangan; belum tersedia sebagai aplikasi publik.
 
+| Logo Worknest | Ilustrasi halaman masuk |
+| :---: | :---: |
+| <a href="https://github.com/dionanantach/Worknest/blob/dev/worknest-brand-kit/logo/logomark.png"><img src="https://raw.githubusercontent.com/dionanantach/Worknest/dev/worknest-brand-kit/logo/logomark.png" width="120" alt="Logo Worknest"></a> | <a href="https://github.com/dionanantach/Worknest/blob/dev/public/worknest/login/workspace-desktop.webp"><img src="https://raw.githubusercontent.com/dionanantach/Worknest/dev/public/worknest/login/workspace-desktop.webp" width="130" alt="Ilustrasi halaman masuk Worknest, bukan screenshot antarmuka"></a> |
+
 [Repositori](https://github.com/dionanantach/Worknest) &nbsp;·&nbsp; [Dokumentasi dan panduan menjalankan lokal](https://github.com/dionanantach/Worknest#readme)
 
 ---
@@ -32,6 +37,10 @@ Workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda, dengan inte
 <sub>Python &nbsp; / &nbsp; Pandas &nbsp; / &nbsp; Matplotlib &amp; Seaborn</sub>
 
 Analisis transaksi kafe yang mencakup pembersihan data, jam sibuk, metode pembayaran, dan transaksi per kasir.
+
+| Transaksi per jam | Omzet per menu |
+| :---: | :---: |
+| <a href="./assets/kafe-transaksi-per-jam.png"><img src="./assets/kafe-transaksi-per-jam.png" width="200" alt="Grafik transaksi kafe per jam"></a> | <a href="./assets/kafe-omzet-menu.png"><img src="./assets/kafe-omzet-menu.png" width="200" alt="Grafik omzet kafe menurut menu"></a> |
 
 [Ringkasan analisis](https://github.com/dionanantach/Data-Analytics-Portfolio/tree/main/analisis-penjualan-kafe) &nbsp;·&nbsp; [Notebook](https://github.com/dionanantach/Data-Analytics-Portfolio/blob/main/analisis-penjualan-kafe/analisis_transaksi_kafe.ipynb)
 
