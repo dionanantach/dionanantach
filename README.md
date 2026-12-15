@@ -23,13 +23,13 @@ Linkcah membantu mengatur tautan kerja dengan kategori, pencarian, dan favorit. 
 
 Workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda, dengan integrasi Google Sheets, Drive, dan Calendar.
 
-**Status:** dalam pengembangan; belum tersedia sebagai aplikasi publik.
+**Status:** dalam pengembangan. Demo interaktif tersedia secara lokal di `/demo` dengan data contoh, tanpa login Google.
 
-| Logo Worknest | Ilustrasi halaman masuk |
+| Overview · data contoh | Tasks · data contoh |
 | :---: | :---: |
-| <a href="https://github.com/dionanantach/Worknest/blob/dev/worknest-brand-kit/logo/logomark.png"><img src="https://raw.githubusercontent.com/dionanantach/Worknest/dev/worknest-brand-kit/logo/logomark.png" width="120" alt="Logo Worknest"></a> | <a href="https://github.com/dionanantach/Worknest/blob/dev/public/worknest/login/workspace-desktop.webp"><img src="https://raw.githubusercontent.com/dionanantach/Worknest/dev/public/worknest/login/workspace-desktop.webp" width="130" alt="Ilustrasi halaman masuk Worknest, bukan screenshot antarmuka"></a> |
+| <a href="https://github.com/user-attachments/assets/d392eb25-6b75-4a18-b18a-289e4e9dda67"><img src="https://github.com/user-attachments/assets/d392eb25-6b75-4a18-b18a-289e4e9dda67" width="200" alt="Demo Worknest: halaman Overview dengan fokus dan agenda harian"></a> | <a href="https://github.com/user-attachments/assets/2be8e720-cf9d-44c8-a940-437fb7691bb1"><img src="https://github.com/user-attachments/assets/2be8e720-cf9d-44c8-a940-437fb7691bb1" width="200" alt="Demo Worknest: daftar tugas dengan pencarian dan filter status"></a> |
 
-[Repositori](https://github.com/dionanantach/Worknest) &nbsp;·&nbsp; [Dokumentasi dan panduan menjalankan lokal](https://github.com/dionanantach/Worknest#readme)
+[Repositori](https://github.com/dionanantach/Worknest) &nbsp;·&nbsp; [Panduan menjalankan demo](https://github.com/dionanantach/Worknest#menjalankan-lokal)
 
 ---
 
