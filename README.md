@@ -11,18 +11,16 @@ Portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengel
 ### Linkcah
 <sub>PWA &nbsp; / &nbsp; JavaScript &nbsp; / &nbsp; Google Sheets &amp; Apps Script</sub>
 
-Linkcah membantu mengatur tautan kerja berdasarkan kategori, lengkap dengan pencarian dan favorit. Data tersinkron melalui Google Sheets, sehingga daftar tautan tetap sama di laptop dan ponsel. Linkcah juga mendukung pemasangan sebagai PWA.
+Linkcah membantu mengatur tautan kerja dengan kategori, pencarian, dan favorit. Mendukung sinkronisasi Google Sheets serta pemasangan sebagai PWA.
 
-[![Tampilan demo Linkcah dengan kategori dan kartu tautan kerja](./assets/linkcah-demo.png)](https://dionanantach.github.io/linkcah/?demo)
-
-[Demo aplikasi](https://dionanantach.github.io/linkcah/?demo) &nbsp;·&nbsp; [Repositori dan dokumentasi](https://github.com/dionanantach/linkcah)
+[Demo aplikasi](https://dionanantach.github.io/linkcah/?demo) &nbsp;·&nbsp; [Lihat tampilan](./assets/linkcah-demo.png) &nbsp;·&nbsp; [Repositori dan dokumentasi](https://github.com/dionanantach/linkcah)
 
 ---
 
 ### Worknest
 <sub>Next.js &nbsp; / &nbsp; React &amp; TypeScript &nbsp; / &nbsp; Google Workspace</sub>
 
-Worknest adalah workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda. Google Sheets menyimpan data tugas dan catatan, sementara integrasi Drive dan Calendar menyediakan akses ke dokumen serta jadwal.
+Workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda, dengan integrasi Google Sheets, Drive, dan Calendar.
 
 **Status:** dalam pengembangan; belum tersedia sebagai aplikasi publik.
 
@@ -33,13 +31,9 @@ Worknest adalah workspace pribadi untuk tugas, proyek, catatan, dokumen, dan age
 ### Analisis Penjualan Kafe
 <sub>Python &nbsp; / &nbsp; Pandas &nbsp; / &nbsp; Matplotlib &amp; Seaborn</sub>
 
-Proyek ini membahas pola transaksi penjualan kafe, mulai dari pembersihan data hingga visualisasi. Analisis mencakup jam sibuk, metode pembayaran, dan transaksi per kasir.
+Analisis transaksi kafe yang mencakup pembersihan data, jam sibuk, metode pembayaran, dan transaksi per kasir.
 
-[![Grafik dari notebook: distribusi jumlah transaksi kafe menurut jam transaksi](./assets/kafe-transaksi-per-jam.png)](https://github.com/dionanantach/Data-Analytics-Portfolio/blob/main/analisis-penjualan-kafe/analisis_transaksi_kafe.ipynb)
-
-<sub>Visualisasi dari notebook analisis penjualan kafe.</sub>
-
-[Ringkasan analisis](https://github.com/dionanantach/Data-Analytics-Portfolio/tree/main/analisis-penjualan-kafe) &nbsp;·&nbsp; [Notebook](https://github.com/dionanantach/Data-Analytics-Portfolio/blob/main/analisis-penjualan-kafe/analisis_transaksi_kafe.ipynb)
+[Ringkasan analisis](https://github.com/dionanantach/Data-Analytics-Portfolio/tree/main/analisis-penjualan-kafe) &nbsp;·&nbsp; [Lihat grafik](./assets/kafe-transaksi-per-jam.png) &nbsp;·&nbsp; [Notebook](https://github.com/dionanantach/Data-Analytics-Portfolio/blob/main/analisis-penjualan-kafe/analisis_transaksi_kafe.ipynb)
 
 ## Teknologi
 
