@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Dion Ananta — Aplikasi Web, Integrasi Google Workspace, dan Analisis Data">
-</p>
-
 Portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengelolaan tugas, dokumen, dan tautan kerja dengan integrasi Google Workspace, serta analisis transaksi kafe menggunakan Python.
 
 [Proyek](#proyek) &nbsp;·&nbsp; [Teknologi](#teknologi) &nbsp;·&nbsp; [Kontak](#kontak)
