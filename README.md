@@ -1,28 +1,19 @@
-# Halo, saya Dion.
+# Dion Ananta
 
-Saya mengembangkan aplikasi web untuk kebutuhan sehari-hari dan belajar analisis data lewat proyek yang saya kerjakan. Saya senang merapikan hal yang awalnya tersebar: tautan kerja, daftar tugas, sampai data transaksi.
+Saya mengembangkan aplikasi web untuk pengelolaan tugas, dokumen, dan tautan kerja, dengan Google Sheets dan Apps Script sebagai bagian dari integrasinya. Saya juga mempelajari analisis data menggunakan Python melalui proyek penjualan kafe.
 
-Di sini saya menyimpan kode, catatan proses, dan hal yang saya pelajari sepanjang pengerjaannya.
+## Proyek
 
-### Mulai dari sini
-
-| Proyek | Tentang proyeknya |
+| Proyek | Deskripsi |
 | :--- | :--- |
-| **[Linkcah](https://github.com/dionanantach/linkcah)** | Tempat mengumpulkan tautan kerja, dengan kategori, pencarian, dan sinkronisasi lewat Google Sheets. Bisa dipasang sebagai PWA di HP. [Coba demo →](https://dionanantach.github.io/linkcah/?demo) |
-| **[Worknest](https://github.com/dionanantach/worknest)** | Workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda. Dibangun dengan Next.js dan integrasi layanan Google. Masih dalam pengembangan. |
-| **[Data Analytics Portfolio](https://github.com/dionanantach/data-analytics-portfolio)** | Catatan eksplorasi, pembersihan, dan visualisasi data dengan Python. Proyek pertama membahas penjualan dan pola transaksi kafe. |
+| **[Linkcah](https://github.com/dionanantach/linkcah)** | Aplikasi pengelola tautan kerja dengan kategori, pencarian, dan sinkronisasi Google Sheets. Tersedia sebagai PWA untuk laptop dan ponsel. [Demo](https://dionanantach.github.io/linkcah/?demo). |
+| **[Worknest](https://github.com/dionanantach/worknest)** | Aplikasi untuk mengelola tugas, proyek, catatan, dokumen, dan agenda. Menggunakan Next.js dengan integrasi Google Sheets, Drive, dan Calendar. Masih dalam pengembangan. |
+| **[Data Analytics Portfolio](https://github.com/dionanantach/data-analytics-portfolio)** | Analisis penjualan kafe yang mencakup pembersihan data transaksi, pola jam sibuk, metode pembayaran, dan transaksi per kasir. Dikerjakan menggunakan Python, Pandas, Matplotlib, dan Seaborn. |
 
-### Cara saya mengerjakan proyek
+## Pengembangan
 
-Saya mulai dari masalah yang saya temui, menentukan fitur yang dibutuhkan, lalu mencoba hasilnya di laptop dan HP. Saya memakai bantuan AI untuk desain, penulisan kode, dan pengujian. Kebutuhan, arah pengerjaan, serta keputusan akhirnya tetap saya periksa sendiri.
+Saya menyusun kebutuhan fitur, meninjau tampilan, dan menguji aplikasi di laptop serta ponsel. Dalam pengerjaannya, saya menggunakan bantuan AI untuk desain, penulisan kode, dan pengujian. Pembagian peran dan catatan teknis dijelaskan pada dokumentasi proyek yang bersangkutan.
 
-### Yang sedang saya pelajari
-
-- Pengembangan aplikasi web dengan Next.js, React, dan TypeScript.
-- Integrasi Google Sheets dan Google Apps Script.
-- Analisis data dengan Python, Pandas, Matplotlib, dan Seaborn.
-- Membuat antarmuka yang rapi dan nyaman dipakai.
-
----
+## Kontak
 
 [Instagram](https://www.instagram.com/dionanantachouren_/)
