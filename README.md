@@ -2,7 +2,7 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Dion Ananta — Aplikasi Web, Integrasi Google Workspace, dan Analisis Data">
 </p>
 
-Pengembangan aplikasi untuk pengelolaan tugas, dokumen, dan tautan kerja, dengan integrasi Google Sheets, Drive, dan Calendar. Analisis data transaksi dikerjakan menggunakan Python.
+Mengembangkan aplikasi web untuk mengelola tugas, dokumen, dan tautan kerja melalui integrasi Google Sheets, Drive, dan Calendar. Menganalisis data transaksi menggunakan Python.
 
 [Proyek](#proyek) &nbsp;·&nbsp; [Teknologi](#teknologi) &nbsp;·&nbsp; [Kontak](#kontak)
 
@@ -11,7 +11,7 @@ Pengembangan aplikasi untuk pengelolaan tugas, dokumen, dan tautan kerja, dengan
 ### Linkcah
 <sub>PWA &nbsp; / &nbsp; JavaScript &nbsp; / &nbsp; Google Sheets &amp; Apps Script</sub>
 
-Aplikasi pengelola tautan kerja dengan kategori, pencarian, favorit, dan sinkronisasi antarperangkat. Dapat dipasang sebagai PWA di laptop dan ponsel.
+Linkcah mengelompokkan tautan kerja berdasarkan kategori, menyediakan pencarian dan favorit, serta menyinkronkan data antarperangkat. Pengguna dapat memasang Linkcah sebagai PWA di laptop dan ponsel.
 
 [![Tampilan demo Linkcah dengan kategori dan kartu tautan kerja](./assets/linkcah-demo.png)](https://dionanantach.github.io/linkcah/?demo)
 
@@ -22,7 +22,7 @@ Aplikasi pengelola tautan kerja dengan kategori, pencarian, favorit, dan sinkron
 ### Worknest
 <sub>Next.js &nbsp; / &nbsp; React &amp; TypeScript &nbsp; / &nbsp; Google Workspace</sub>
 
-Aplikasi pengelolaan tugas, proyek, catatan, dokumen, dan agenda. Data tugas dan catatan tersimpan di Google Sheets, dokumen terhubung ke Drive, dan agenda dapat dihubungkan ke Calendar.
+Worknest mengelola tugas, proyek, catatan, dokumen, dan agenda. Aplikasi menyimpan tugas dan catatan di Google Sheets, mengakses dokumen melalui Drive, serta menghubungkan agenda dengan Calendar.
 
 **Status:** dalam pengembangan; belum tersedia sebagai aplikasi publik.
 
@@ -33,7 +33,7 @@ Aplikasi pengelolaan tugas, proyek, catatan, dokumen, dan agenda. Data tugas dan
 ### Analisis Penjualan Kafe
 <sub>Python &nbsp; / &nbsp; Pandas &nbsp; / &nbsp; Matplotlib &amp; Seaborn</sub>
 
-Pembersihan dan eksplorasi data transaksi kafe untuk meninjau pola jam sibuk, metode pembayaran, dan transaksi per kasir.
+Membersihkan dan mengeksplorasi data transaksi kafe untuk mengidentifikasi jam sibuk, membandingkan metode pembayaran, dan meninjau transaksi per kasir.
 
 [![Grafik dari notebook: distribusi jumlah transaksi kafe menurut jam transaksi](./assets/kafe-transaksi-per-jam.png)](https://github.com/dionanantach/Data-Analytics-Portfolio/blob/main/analisis-penjualan-kafe/analisis_transaksi_kafe.ipynb)
 
@@ -43,7 +43,7 @@ Pembersihan dan eksplorasi data transaksi kafe untuk meninjau pola jam sibuk, me
 
 ## Teknologi
 
-| Bidang | Teknologi yang digunakan |
+| Bidang | Teknologi |
 | :--- | :--- |
 | Aplikasi web | Next.js, React, TypeScript, JavaScript |
 | Integrasi | Google Apps Script, Sheets, Drive, Calendar |
@@ -52,7 +52,7 @@ Pembersihan dan eksplorasi data transaksi kafe untuk meninjau pola jam sibuk, me
 <details>
 <summary>Catatan pengembangan</summary>
 
-Pengembangan menggunakan bantuan AI untuk desain, penulisan kode, dan pengujian. Peran pengembang mencakup penyusunan kebutuhan fitur, peninjauan hasil, serta pengujian aplikasi di laptop dan ponsel.
+AI membantu proses desain, penulisan kode, dan pengujian. Pengembang menyusun kebutuhan fitur, meninjau hasil, serta menguji aplikasi di laptop dan ponsel.
 
 </details>
 
