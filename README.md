@@ -1,4 +1,5 @@
-Portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengelolaan tugas, dokumen, dan tautan kerja dengan integrasi Google Workspace, serta analisis transaksi kafe menggunakan Python.
+Hai, Saya Dion Ananta
+Saya memiliki portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengelolaan tugas, dokumen, dan tautan kerja dengan integrasi Google Workspace, serta analisis transaksi kafe menggunakan Python.
 
 [Proyek](#proyek) &nbsp;·&nbsp; [Teknologi](#teknologi) &nbsp;·&nbsp; [Kontak](#kontak)
 
@@ -8,7 +9,7 @@ Portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengel
 ### Linkcah
 <sub>PWA &nbsp; / &nbsp; JavaScript &nbsp; / &nbsp; Google Sheets &amp; Apps Script</sub>
 
-Linkcah membantu mengatur tautan kerja dengan kategori, pencarian, dan favorit. Mendukung sinkronisasi Google Sheets serta pemasangan sebagai PWA.
+Linkcah membantu mengatur tautan/link kerja dengan kategori, pencarian, dan favorit. Mendukung sinkronisasi Google Sheets serta pemasangan sebagai PWA.
 
 | Tampilan laptop | Tampilan ponsel |
 | :---: | :---: |
@@ -21,7 +22,7 @@ Linkcah membantu mengatur tautan kerja dengan kategori, pencarian, dan favorit. 
 ### Worknest
 <sub>Next.js &nbsp; / &nbsp; React &amp; TypeScript &nbsp; / &nbsp; Google Workspace</sub>
 
-Workspace pribadi untuk tugas, proyek, catatan, dokumen, dan agenda, dengan integrasi Google Sheets, Drive, dan Calendar.
+Workspace pribadi untuk mengelola tugas, proyek, catatan, dokumen, dan agenda, dengan integrasi Google Sheets, Drive, dan Calendar.
 
 **Status:** dalam pengembangan. Demo interaktif tersedia secara lokal di `/demo` dengan data contoh, tanpa login Google.
 
