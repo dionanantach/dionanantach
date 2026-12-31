@@ -1,5 +1,4 @@
-Hai, Saya Dion Ananta
-Saya memiliki portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengelolaan tugas, dokumen, dan tautan kerja dengan integrasi Google Workspace, serta analisis transaksi kafe menggunakan Python.
+Hai, Saya memiliki portofolio aplikasi web dan analisis data. Proyek di halaman ini mencakup pengelolaan tugas, dokumen, dan tautan kerja dengan integrasi Google Workspace, serta analisis transaksi kafe menggunakan Python.
 
 [Proyek](#proyek) &nbsp;·&nbsp; [Teknologi](#teknologi) &nbsp;·&nbsp; [Kontak](#kontak)
 
